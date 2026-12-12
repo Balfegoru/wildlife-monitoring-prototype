@@ -28,3 +28,4 @@
 2. Установите зависимости (если их нет в окружении):
    ```bash
    pip install -q transformers torch pandas matplotlib pillow
+   ```
